@@ -13,7 +13,7 @@
       "installREnv": true,
       "version": "none",
       "pakVersion": "auto",
-      "vscodeRSupport": "full",
+      "vscodeRSupport": "lsp",
       "pandocVersion": "auto",
       "arfVersion": "latest"
     }
