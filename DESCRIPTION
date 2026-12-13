@@ -2,8 +2,9 @@ Package: analysispipeline
 Type: Package
 Title: Provides structured interface for statistical analysis
 Version: 0.1.0
-Author: Miguel Julio Rodo
-Maintainer: Miguel Julio Rodo <rdxmig002@myuct.ac.za>
+Authors@R: person("Miguel J.", "Rodo", email = "miguel.rodo@outlook.com", role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-2036-4878"))
+Maintainer: Miguel J. Rodo <miguel.rodo@outlook.com>
 Description: More about what it does (maybe more than one line)
     Use four spaces when indenting paragraphs within the Description.
 License: MIT + file LICENSE
