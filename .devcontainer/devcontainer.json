@@ -7,7 +7,7 @@
       "installSetupmjr": true,
       "runOnStart": false
     },
-    "ghcr.io/miguelrodo/devcontainerfeatures/renv-cache:1.18.0": {},
+    "ghcr.io/miguelrodo/devcontainerfeatures/renv-cache:1.19.1": {},
     "ghcr.io/rocker-org/devcontainer-features/r-rig:2": {
       "installDevTools": false,
       "installREnv": true,
